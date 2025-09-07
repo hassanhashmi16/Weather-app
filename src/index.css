@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@config "./tailwind.config.js";
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.button:hover {
+    cursor: pointer;
+    scale: 105%;
+    transition-duration: 300ms;
+}
+
+.searchtext {
+    cursor: pointer;
+}
